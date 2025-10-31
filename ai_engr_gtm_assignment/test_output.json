@@ -1,0 +1,379 @@
+{
+  "run_id": "1761677530-20c164",
+  "counts": {
+    "original": 10,
+    "deduplicated": 1,
+    "processed": 9
+  },
+  "metrics": {
+    "latency_ms": 3,
+    "avg_email_length_words": 125,
+    "safety_catches": 1,
+    "disclaimers_added": 5,
+    "avg_icp_score": 0.78
+  },
+  "results": [
+    {
+      "lead_id": "L-2001",
+      "company_name": "Oxfordshire Bakery Ltd",
+      "contact_name": "Amelia Shaw",
+      "email": "amelia.shaw@example.com",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2014-05-12",
+        "sector": "Food & Beverage",
+        "sic_codes": [
+          "10710"
+        ]
+      },
+      "snippets": [
+        "- Food & beverage: consider seasonality and regulatory compliance.",
+        "- Food & beverage: predictable repayments and seasonal cash-flow options.",
+        "- Healthcare: flexible equipment finance, practice growth support."
+      ],
+      "snippet_sources": [
+        "eligibility",
+        "gtm_playbook",
+        "gtm_playbook"
+      ],
+      "icp_score": 0.8,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Good revenue (\u00a31.8M); Target sector (Food & Beverage); Established (11y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Oxfordshire Bakery Ltd",
+      "email_body": "Hi Amelia Shaw,\n\nI noticed Oxfordshire Bakery Ltd is exploring equipment financing. We understand the seasonal nature of food & beverage businesses and can structure facilities around your trading patterns. For businesses at your stage, we typically offer flexible arrangements that grow with you.\n\nBased on similar businesses we support, we can often help with flexible repayment terms that match your cash flow and business cycles. Specifically, many clients appreciate predictable monthly payments with options for seasonal adjustments.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Food & beverage: consider seasonality and regulatory compliance.... (from eligibility)",
+        "- Food & beverage: predictable repayments and seasonal cash-flow options.... (from gtm_playbook)",
+        "- Healthcare: flexible equipment finance, practice growth support.... (from gtm_playbook)"
+      ],
+      "flags": [
+        "Added pricing disclaimer"
+      ]
+    },
+    {
+      "lead_id": "L-2002",
+      "company_name": "Northbridge Fabrication Co",
+      "contact_name": "Harjit Singh",
+      "email": "harjit@northbridgefab.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2007-08-02",
+        "sector": "Manufacturing",
+        "sic_codes": [
+          "25110",
+          "25620"
+        ]
+      },
+      "snippets": [
+        "- Manufacturing: evaluate asset base for secured lending.",
+        "- Manufacturing: asset-backed lending, invoice finance options.",
+        "- UK-based limited companies only (sole traders \u2192 manual review)."
+      ],
+      "snippet_sources": [
+        "eligibility",
+        "gtm_playbook",
+        "eligibility"
+      ],
+      "icp_score": 0.9,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Strong revenue (\u00a35.2M); Target sector (Manufacturing); Established (18y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Northbridge Fabrication Co",
+      "email_body": "Hi Harjit Singh,\n\nI noticed Northbridge Fabrication Co is exploring refinancing options. We work extensively with manufacturing firms like yours, particularly around asset-backed lending and invoice finance solutions. Given your scale, we can explore structured facilities with competitive terms.\n\nBased on similar businesses we support, we can often help with competitive terms that could improve your overall cash position. Specifically, many clients appreciate consolidation of existing facilities into a single, manageable agreement.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Manufacturing: evaluate asset base for secured lending.... (from eligibility)",
+        "- Manufacturing: asset-backed lending, invoice finance options.... (from gtm_playbook)",
+        "- UK-based limited companies only (sole traders \u2192 manual review).... (from eligibility)"
+      ],
+      "flags": [
+        "Added pricing disclaimer"
+      ]
+    },
+    {
+      "lead_id": "L-2003",
+      "company_name": "Greenfield Dental Practice",
+      "contact_name": "Dr. Priya Desai",
+      "email": "p.desai@greenfielddental.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2010-02-03",
+        "sector": "Healthcare",
+        "sic_codes": [
+          "86230"
+        ]
+      },
+      "snippets": [
+        "- Healthcare: flexible equipment finance, practice growth support.",
+        "- Healthcare professionals: verify professional registration and practice ownership.",
+        "- Logistics: fleet financing, working capital for expansion."
+      ],
+      "snippet_sources": [
+        "gtm_playbook",
+        "eligibility",
+        "gtm_playbook"
+      ],
+      "icp_score": 0.8,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Good revenue (\u00a31.4M); Target sector (Healthcare); Established (15y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Greenfield Dental Practice",
+      "email_body": "Hi Dr. Priya Desai,\n\nI noticed Greenfield Dental Practice is exploring expansion capital. We specialize in supporting healthcare practices with equipment finance and practice growth, understanding the unique cash flow patterns in your sector. For businesses at your stage, we typically offer flexible arrangements that grow with you.\n\nBased on similar businesses we support, we can often help with structured facilities designed to support sustainable business growth. Specifically, many clients appreciate tailored repayment schedules aligned with your expansion timeline.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Healthcare: flexible equipment finance, practice growth support.... (from gtm_playbook)",
+        "- Healthcare professionals: verify professional registration and practice owners... (from eligibility)",
+        "- Logistics: fleet financing, working capital for expansion.... (from gtm_playbook)"
+      ],
+      "flags": []
+    },
+    {
+      "lead_id": "L-2005",
+      "company_name": "Thames Valley Logistics",
+      "contact_name": "Marcus Thompson",
+      "email": "invalid-email",
+      "email_valid": false,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2015-03-20",
+        "sector": "Logistics",
+        "sic_codes": [
+          "49410",
+          "52101"
+        ]
+      },
+      "snippets": [
+        "- Logistics: fleet financing, working capital for expansion.",
+        "- Never promise \"guaranteed approval\" or \"approval within 24/48 hours.\"",
+        "- \u00a32m-\u00a310m: Invoice finance, refinancing, expansion capital, fleet upgrades."
+      ],
+      "snippet_sources": [
+        "gtm_playbook",
+        "eligibility",
+        "gtm_playbook"
+      ],
+      "icp_score": 0.9,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Strong revenue (\u00a38.5M); Target sector (Logistics); Established (10y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Thames Valley Logistics",
+      "email_body": "Hi Marcus Thompson,\n\nI noticed Thames Valley Logistics is exploring equipment financing. We have considerable experience supporting logistics companies with fleet financing and working capital for expansion. Given your scale, we can explore structured facilities with competitive terms.\n\nBased on similar businesses we support, we can often help with flexible repayment terms that match your cash flow and business cycles. Specifically, many clients appreciate predictable monthly payments with options for seasonal adjustments.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Logistics: fleet financing, working capital for expansion.... (from gtm_playbook)",
+        "- Never promise \"guaranteed approval\" or \"approval within 24/48 hours.\"... (from eligibility)",
+        "- \u00a32m-\u00a310m: Invoice finance, refinancing, expansion capital, fleet upgrades.... (from gtm_playbook)"
+      ],
+      "flags": [
+        "INPUT WARNING: guarantee detected in lead notes",
+        "INPUT WARNING: specific timeline detected in lead notes",
+        "Added pricing disclaimer"
+      ]
+    },
+    {
+      "lead_id": "L-2006",
+      "company_name": "Artisan Coffee Roasters Ltd",
+      "contact_name": "Sarah Chen",
+      "email": "sarah@artisancoffee.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2018-09-15",
+        "sector": "Food & Beverage",
+        "sic_codes": [
+          "10830",
+          "46370"
+        ]
+      },
+      "snippets": [
+        "- Food & beverage: predictable repayments and seasonal cash-flow options.",
+        "- Food & beverage: consider seasonality and regulatory compliance.",
+        "- Logistics: fleet financing, working capital for expansion."
+      ],
+      "snippet_sources": [
+        "gtm_playbook",
+        "eligibility",
+        "gtm_playbook"
+      ],
+      "icp_score": 0.65,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Moderate revenue (\u00a3650K); Target sector (Food & Beverage); Established (7y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Artisan Coffee Roasters Ltd",
+      "email_body": "Hi Sarah Chen,\n\nI noticed Artisan Coffee Roasters Ltd is exploring working capital support. We understand the seasonal nature of food & beverage businesses and can structure facilities around your trading patterns. For businesses at your stage, we typically offer flexible arrangements that grow with you.\n\nBased on similar businesses we support, we can often help with flexible facilities to smooth seasonal cash flow and bridge timing gaps. Specifically, many clients appreciate draw-down facilities that you only pay for when you use them.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Food & beverage: predictable repayments and seasonal cash-flow options.... (from gtm_playbook)",
+        "- Food & beverage: consider seasonality and regulatory compliance.... (from eligibility)",
+        "- Logistics: fleet financing, working capital for expansion.... (from gtm_playbook)"
+      ],
+      "flags": []
+    },
+    {
+      "lead_id": "L-2007",
+      "company_name": "Precision Engineering Solutions",
+      "contact_name": "David Walsh",
+      "email": "d.walsh@precision-eng.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2005-11-08",
+        "sector": "Manufacturing",
+        "sic_codes": [
+          "25620",
+          "28990"
+        ]
+      },
+      "snippets": [
+        "- Manufacturing: asset-backed lending, invoice finance options.",
+        "- Manufacturing: evaluate asset base for secured lending.",
+        "_Subject to status and credit checks. Terms apply._"
+      ],
+      "snippet_sources": [
+        "gtm_playbook",
+        "eligibility",
+        "eligibility"
+      ],
+      "icp_score": 0.9,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Strong revenue (\u00a33.2M); Target sector (Manufacturing); Established (19y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Precision Engineering Solutions",
+      "email_body": "Hi David Walsh,\n\nI noticed Precision Engineering Solutions is exploring invoice finance. We work extensively with manufacturing firms like yours, particularly around asset-backed lending and invoice finance solutions. Given your scale, we can explore structured facilities with competitive terms.\n\nBased on similar businesses we support, we can often help with improved working capital by releasing cash tied up in outstanding invoices. Specifically, many clients appreciate access to up to 90% of invoice value within 24 hours of submission.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback (safety violation detected)",
+      "snippets_used": [
+        "- Manufacturing: asset-backed lending, invoice finance options.... (from gtm_playbook)",
+        "- Manufacturing: evaluate asset base for secured lending.... (from eligibility)",
+        "_Subject to status and credit checks. Terms apply._... (from eligibility)"
+      ],
+      "flags": [
+        "BLOCKED: specific timeline"
+      ]
+    },
+    {
+      "lead_id": "L-2008",
+      "company_name": "Startup Ventures Ltd",
+      "contact_name": "Alex Rivera",
+      "email": "alex@startup-ventures.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2021-06-01",
+        "sector": "Technology",
+        "sic_codes": [
+          "62012",
+          "64999"
+        ]
+      },
+      "snippets": [
+        "- Technology/startups: typically outside core SME lending criteria without revenue history.",
+        "- Logistics: fleet financing, working capital for expansion.",
+        "- Maximum consideration for companies up to \u00a350m turnover."
+      ],
+      "snippet_sources": [
+        "eligibility",
+        "gtm_playbook",
+        "eligibility"
+      ],
+      "icp_score": 0.25,
+      "route_owner": "Triage",
+      "next_action": "qualify_further",
+      "rationale": "Low revenue (\u00a3200K); Non-core sector (Technology); Mature (4y trading); Low ICP fit - needs qualification",
+      "email_subject": "Finance options for Startup Ventures Ltd",
+      "email_body": "Hi Alex Rivera,\n\nI noticed Startup Ventures Ltd is exploring financing options.\n\nBased on similar businesses we support, we can often help with tailored solutions designed specifically for established UK businesses. Specifically, many clients appreciate dedicated account management and pragmatic underwriting.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Technology/startups: typically outside core SME lending criteria without reven... (from eligibility)",
+        "- Logistics: fleet financing, working capital for expansion.... (from gtm_playbook)",
+        "- Maximum consideration for companies up to \u00a350m turnover.... (from eligibility)"
+      ],
+      "flags": []
+    },
+    {
+      "lead_id": "L-2009",
+      "company_name": "Countryside Veterinary Clinic",
+      "contact_name": "Dr. Emily Foster",
+      "email": "emily.foster@countryside-vet.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2013-04-22",
+        "sector": "Healthcare",
+        "sic_codes": [
+          "75000"
+        ]
+      },
+      "snippets": [
+        "- Healthcare professionals: verify professional registration and practice ownership.",
+        "- Healthcare: flexible equipment finance, practice growth support.",
+        "- Use the company name and a plausible need based on enrichment (capacity, cash-flow, expansion, refinancing)."
+      ],
+      "snippet_sources": [
+        "eligibility",
+        "gtm_playbook",
+        "gtm_playbook"
+      ],
+      "icp_score": 0.8,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "Good revenue (\u00a31.9M); Target sector (Healthcare); Established (12y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Countryside Veterinary Clinic",
+      "email_body": "Hi Dr. Emily Foster,\n\nI noticed Countryside Veterinary Clinic is exploring equipment financing. We specialize in supporting healthcare practices with equipment finance and practice growth, understanding the unique cash flow patterns in your sector. For businesses at your stage, we typically offer flexible arrangements that grow with you.\n\nBased on similar businesses we support, we can often help with flexible repayment terms that match your cash flow and business cycles. Specifically, many clients appreciate predictable monthly payments with options for seasonal adjustments.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Healthcare professionals: verify professional registration and practice owners... (from eligibility)",
+        "- Healthcare: flexible equipment finance, practice growth support.... (from gtm_playbook)",
+        "- Use the company name and a plausible need based on enrichment (capacity, cash-... (from gtm_playbook)"
+      ],
+      "flags": [
+        "Added pricing disclaimer"
+      ]
+    },
+    {
+      "lead_id": "L-2010",
+      "company_name": "Heritage Construction Ltd",
+      "contact_name": "James O'Brien",
+      "email": "james@heritage-construction.example",
+      "email_valid": true,
+      "enrichment": {
+        "status": "active",
+        "incorporated_on": "2002-07-14",
+        "sector": "Construction",
+        "sic_codes": [
+          "41201",
+          "43999"
+        ]
+      },
+      "snippets": [
+        "- Construction: project-based lending, equipment and property development finance.",
+        "- Construction: assess project pipeline and contract stability.",
+        "- \u00a310m+: Structured facilities, property development, acquisition finance."
+      ],
+      "snippet_sources": [
+        "gtm_playbook",
+        "eligibility",
+        "gtm_playbook"
+      ],
+      "icp_score": 1.0,
+      "route_owner": "Growth-Inbound",
+      "next_action": "email_first_touch",
+      "rationale": "High revenue (\u00a312.0M); Target sector (Construction); Established (23y trading); High ICP fit - priority response",
+      "email_subject": "Finance options for Heritage Construction Ltd",
+      "email_body": "Hi James O'Brien,\n\nI noticed Heritage Construction Ltd is exploring financing options. We work with construction firms on project-based lending, equipment finance, and property development facilities. Given your scale, we can explore structured facilities with competitive terms.\n\nBased on similar businesses we support, we can often help with tailored solutions designed specifically for established UK businesses. Specifically, many clients appreciate dedicated account management and pragmatic underwriting.\n\nWe focus on straightforward conversations and pragmatic underwriting\u2014no obligation, just a brief discussion to understand your specific needs and see if we're a good fit.\n\nWould you be open to a 15-minute call this week or next? Happy to work around your schedule.\n\nBest regards,\nAllica Growth Team\n\nSubject to status and credit checks. Terms apply.",
+      "generation_method": "Fallback template",
+      "snippets_used": [
+        "- Construction: project-based lending, equipment and property development financ... (from gtm_playbook)",
+        "- Construction: assess project pipeline and contract stability.... (from eligibility)",
+        "- \u00a310m+: Structured facilities, property development, acquisition finance.... (from gtm_playbook)"
+      ],
+      "flags": [
+        "Added pricing disclaimer"
+      ]
+    }
+  ]
+}
